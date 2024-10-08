@@ -1,3 +1,4 @@
+import utils.session
 import qrcode
 
 theData =  input('Message or the link that you want to place in the QR: ').strip()
